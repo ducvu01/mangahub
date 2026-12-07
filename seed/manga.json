@@ -1,0 +1,388 @@
+[
+  {
+    "id": "one-piece",
+    "title": "One Piece",
+    "author": "Eiichiro Oda",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "status": "ongoing",
+    "total_chapters": 1150,
+    "description": "A young pirate and his crew sail the Grand Line searching for the ultimate treasure."
+  },
+  {
+    "id": "naruto",
+    "title": "Naruto",
+    "author": "Masashi Kishimoto",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "status": "completed",
+    "total_chapters": 700,
+    "description": "An outcast ninja dreams of becoming the leader of his village."
+  },
+  {
+    "id": "bleach",
+    "title": "Bleach",
+    "author": "Tite Kubo",
+    "genres": [
+      "Action",
+      "Supernatural"
+    ],
+    "status": "completed",
+    "total_chapters": 686,
+    "description": "A teenager gains the powers of a soul reaper and defends the living from spirits."
+  },
+  {
+    "id": "death-note",
+    "title": "Death Note",
+    "author": "Tsugumi Ohba",
+    "genres": [
+      "Mystery",
+      "Psychological",
+      "Supernatural"
+    ],
+    "status": "completed",
+    "total_chapters": 108,
+    "description": "A student finds a notebook that kills anyone whose name is written in it."
+  },
+  {
+    "id": "fullmetal-alchemist",
+    "title": "Fullmetal Alchemist",
+    "author": "Hiromu Arakawa",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "status": "completed",
+    "total_chapters": 108,
+    "description": "Two brothers use alchemy to search for a way to restore their bodies."
+  },
+  {
+    "id": "attack-on-titan",
+    "title": "Attack on Titan",
+    "author": "Hajime Isayama",
+    "genres": [
+      "Action",
+      "Drama",
+      "Horror"
+    ],
+    "status": "completed",
+    "total_chapters": 139,
+    "description": "Humanity hides behind walls from giants that devour people."
+  },
+  {
+    "id": "dragon-ball",
+    "title": "Dragon Ball",
+    "author": "Akira Toriyama",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy"
+    ],
+    "status": "completed",
+    "total_chapters": 519,
+    "description": "A boy with a monkey tail hunts for magic orbs and grows into a martial arts hero."
+  },
+  {
+    "id": "demon-slayer",
+    "title": "Demon Slayer",
+    "author": "Koyoharu Gotouge",
+    "genres": [
+      "Action",
+      "Fantasy",
+      "Supernatural"
+    ],
+    "status": "completed",
+    "total_chapters": 205,
+    "description": "A kind boy becomes a demon slayer to cure his sister."
+  },
+  {
+    "id": "jujutsu-kaisen",
+    "title": "Jujutsu Kaisen",
+    "author": "Gege Akutami",
+    "genres": [
+      "Action",
+      "Supernatural",
+      "Horror"
+    ],
+    "status": "completed",
+    "total_chapters": 271,
+    "description": "A high schooler swallows a cursed object and joins a school of sorcerers."
+  },
+  {
+    "id": "chainsaw-man",
+    "title": "Chainsaw Man",
+    "author": "Tatsuki Fujimoto",
+    "genres": [
+      "Action",
+      "Horror",
+      "Comedy"
+    ],
+    "status": "ongoing",
+    "total_chapters": 200,
+    "description": "A broke devil hunter merges with his chainsaw devil pet and fights for a normal life."
+  },
+  {
+    "id": "hunter-x-hunter",
+    "title": "Hunter x Hunter",
+    "author": "Yoshihiro Togashi",
+    "genres": [
+      "Adventure",
+      "Fantasy",
+      "Action"
+    ],
+    "status": "ongoing",
+    "total_chapters": 400,
+    "description": "A boy becomes a Hunter to find his father and meets friends and dangers along the way."
+  },
+  {
+    "id": "haikyuu",
+    "title": "Haikyu!!",
+    "author": "Haruichi Furudate",
+    "genres": [
+      "Sports",
+      "Comedy",
+      "Drama"
+    ],
+    "status": "completed",
+    "total_chapters": 402,
+    "description": "A short boy with big dreams joins a high school volleyball team."
+  },
+  {
+    "id": "slam-dunk",
+    "title": "Slam Dunk",
+    "author": "Takehiko Inoue",
+    "genres": [
+      "Sports",
+      "Comedy",
+      "Drama"
+    ],
+    "status": "completed",
+    "total_chapters": 276,
+    "description": "A delinquent joins the basketball club to impress a girl and discovers real passion."
+  },
+  {
+    "id": "berserk",
+    "title": "Berserk",
+    "author": "Kentaro Miura",
+    "genres": [
+      "Action",
+      "Fantasy",
+      "Horror"
+    ],
+    "status": "ongoing",
+    "total_chapters": 375,
+    "description": "A lone mercenary fights demons in a dark medieval world."
+  },
+  {
+    "id": "vinland-saga",
+    "title": "Vinland Saga",
+    "author": "Makoto Yukimura",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama"
+    ],
+    "status": "completed",
+    "total_chapters": 218,
+    "description": "A young Viking seeks revenge and later searches for a peaceful land."
+  },
+  {
+    "id": "vagabond",
+    "title": "Vagabond",
+    "author": "Takehiko Inoue",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama"
+    ],
+    "status": "ongoing",
+    "total_chapters": 327,
+    "description": "A fictional retelling of the life of the swordsman Miyamoto Musashi."
+  },
+  {
+    "id": "monster",
+    "title": "Monster",
+    "author": "Naoki Urasawa",
+    "genres": [
+      "Mystery",
+      "Psychological",
+      "Drama"
+    ],
+    "status": "completed",
+    "total_chapters": 162,
+    "description": "A surgeon hunts the patient he once saved, who turned into a killer."
+  },
+  {
+    "id": "20th-century-boys",
+    "title": "20th Century Boys",
+    "author": "Naoki Urasawa",
+    "genres": [
+      "Mystery",
+      "Sci-Fi",
+      "Drama"
+    ],
+    "status": "completed",
+    "total_chapters": 249,
+    "description": "Childhood friends uncover a cult leader tied to their old secret club."
+  },
+  {
+    "id": "fruits-basket",
+    "title": "Fruits Basket",
+    "author": "Natsuki Takaya",
+    "genres": [
+      "Romance",
+      "Slice of Life",
+      "Supernatural"
+    ],
+    "status": "completed",
+    "total_chapters": 136,
+    "description": "A girl moves in with a family cursed to turn into zodiac animals."
+  },
+  {
+    "id": "kaguya-sama",
+    "title": "Kaguya-sama: Love Is War",
+    "author": "Aka Akasaka",
+    "genres": [
+      "Romance",
+      "Comedy"
+    ],
+    "status": "completed",
+    "total_chapters": 281,
+    "description": "Two brilliant students try to make the other confess first."
+  },
+  {
+    "id": "spy-x-family",
+    "title": "Spy x Family",
+    "author": "Tatsuya Endo",
+    "genres": [
+      "Comedy",
+      "Action",
+      "Slice of Life"
+    ],
+    "status": "ongoing",
+    "total_chapters": 100,
+    "description": "A spy, an assassin and a telepath pretend to be a normal family."
+  },
+  {
+    "id": "my-hero-academia",
+    "title": "My Hero Academia",
+    "author": "Kohei Horikoshi",
+    "genres": [
+      "Action",
+      "Sci-Fi",
+      "Comedy"
+    ],
+    "status": "completed",
+    "total_chapters": 430,
+    "description": "A boy without powers inherits a legendary hero's ability."
+  },
+  {
+    "id": "tokyo-ghoul",
+    "title": "Tokyo Ghoul",
+    "author": "Sui Ishida",
+    "genres": [
+      "Horror",
+      "Action",
+      "Psychological"
+    ],
+    "status": "completed",
+    "total_chapters": 143,
+    "description": "A student becomes half ghoul and struggles between two worlds."
+  },
+  {
+    "id": "gintama",
+    "title": "Gintama",
+    "author": "Hideaki Sorachi",
+    "genres": [
+      "Comedy",
+      "Action",
+      "Sci-Fi"
+    ],
+    "status": "completed",
+    "total_chapters": 704,
+    "description": "A lazy samurai takes odd jobs in an alien-occupied Edo."
+  },
+  {
+    "id": "blue-lock",
+    "title": "Blue Lock",
+    "author": "Muneyuki Kaneshiro",
+    "genres": [
+      "Sports",
+      "Drama"
+    ],
+    "status": "ongoing",
+    "total_chapters": 290,
+    "description": "Strikers compete in a harsh program to create Japan's best egoist forward."
+  },
+  {
+    "id": "frieren",
+    "title": "Frieren: Beyond Journey's End",
+    "author": "Kanehito Yamada",
+    "genres": [
+      "Fantasy",
+      "Adventure",
+      "Drama"
+    ],
+    "status": "ongoing",
+    "total_chapters": 130,
+    "description": "An elf mage reflects on time as she retraces her old hero party's journey."
+  },
+  {
+    "id": "dr-stone",
+    "title": "Dr. Stone",
+    "author": "Riichiro Inagaki",
+    "genres": [
+      "Sci-Fi",
+      "Adventure",
+      "Comedy"
+    ],
+    "status": "completed",
+    "total_chapters": 232,
+    "description": "A genius rebuilds civilization after humanity is turned to stone."
+  },
+  {
+    "id": "yotsuba",
+    "title": "Yotsuba&!",
+    "author": "Kiyohiko Azuma",
+    "genres": [
+      "Comedy",
+      "Slice of Life"
+    ],
+    "status": "ongoing",
+    "total_chapters": 110,
+    "description": "A curious little girl finds wonder in everyday things."
+  },
+  {
+    "id": "uzumaki",
+    "title": "Uzumaki",
+    "author": "Junji Ito",
+    "genres": [
+      "Horror",
+      "Mystery",
+      "Supernatural"
+    ],
+    "status": "completed",
+    "total_chapters": 20,
+    "description": "A town becomes cursed by spirals that twist people and nature."
+  },
+  {
+    "id": "akira",
+    "title": "Akira",
+    "author": "Katsuhiro Otomo",
+    "genres": [
+      "Sci-Fi",
+      "Action",
+      "Psychological"
+    ],
+    "status": "completed",
+    "total_chapters": 120,
+    "description": "Biker gangs and a secret project collide in a post-war Neo-Tokyo."
+  }
+]
