@@ -32,16 +32,18 @@ var chatRooms = []string{"general", "one-piece", "naruto", "off-topic"}
 
 var helps = map[string]string{
 	"login":         "Tab: next field | Enter: press button | Ctrl-C: quit",
-	"browser":       "Enter (search box): search | Tab: search/list | Enter or a: add to library | r: release new chapter (admin) | F1-F5: screens",
-	"library":       "Up/Down: select | Enter: update chapter | r: release new chapter (admin) | F1-F5: screens",
-	"discussion":    "Enter (room list): join room | Enter (message box): send | Tab: rooms/message | F1-F5: screens",
-	"notifications": "s: subscribe/unsubscribe to UDP alerts | c: clear | F1-F5: screens",
-	"status":        "F1 Browser | F2 Library | F3 Discussion | F4 Notifications | F5 Status/Help | Ctrl-C quit",
+	"browser":       "Enter (search box): search | Tab: search/list | Enter or a: add to library | r: release new chapter (admin) | Esc: screen menu (or F1-F5)",
+	"library":       "Up/Down: select | Enter: update chapter | r: release new chapter (admin) | Esc: screen menu (or F1-F5)",
+	"discussion":    "Enter (room list): join room | Enter (message box): send | Tab: rooms/message | Esc: screen menu (or F1-F5)",
+	"notifications": "s: subscribe/unsubscribe to UDP alerts | c: clear | Esc: screen menu (or F1-F5)",
+	"status":        "Esc: screen menu (1 Browser, 2 Library, 3 Discussion, 4 Notifications, 5 Status/Help) | F1-F5 also work | Ctrl-C quit",
 }
 
 const helpText = `
 [::b]Keys[::-]
-  F1 Manga Browser    F2 My Library    F3 Discussion    F4 Notifications    F5 this screen
+   Esc opens a screen menu (press 1-5 or use the arrow keys and Enter). F1-F5 do the same where
+  the terminal passes them through (the VS Code terminal does not).
+  1/F1 Manga Browser   2/F2 My Library   3/F3 Discussion   4/F4 Notifications   5/F5 this screen
   Ctrl-C quits.
 
   Browser:       Enter in the search box searches; Tab moves between search box and list;
@@ -209,7 +211,27 @@ func (t *tui) globalKeys(ev *tcell.EventKey) *tcell.EventKey {
 		t.show(name)
 		return nil
 	}
+
+	// Esc opens the screen menu. Some terminals (e.g. the VS Code terminal) keep F1/F3/F5 for
+	// themselves, but Esc always reaches the program. Dialogs keep Esc for "cancel".
+	if ev.Key() == tcell.KeyEscape && !t.pages.HasPage("overlay") {
+		t.openMenu()
+		return nil
+	}
 	return ev
+}
+
+func (t *tui) openMenu() {
+	names := []string{"browser", "library", "discussion", "notifications", "status"}
+	labels := []string{"Manga Browser", "My Library", "Discussion", "Notifications", "Connection Status / Help"}
+	menu := tview.NewList().ShowSecondaryText(false)
+	for i, label := range labels {
+		name := names[i]
+		menu.AddItem(label, "", rune('1'+i), func() { t.show(name) })
+	}
+	menu.SetDoneFunc(func() { t.show(t.current) }) // Esc closes the menu
+	menu.SetBorder(true).SetTitle(" Go to (1-5, Enter, Esc closes) ")
+	t.overlay(center(menu, 40, 9))
 }
 
 func center(p tview.Primitive, w, h int) tview.Primitive {
