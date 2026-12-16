@@ -20,7 +20,7 @@ Ports and secrets come from environment variables (defaults shown in `.env.examp
 The TUI reads `SERVER_HOST` (default `localhost`) plus the same port variables.
 
 ## TUI keys
-`F1` Browser · `F2` Library · `F3` Discussion · `F4` Notifications · `F5` Status/Help · `Ctrl-C` quit.
+`Esc` opens a screen menu (press `1` Browser, `2` Library, `3` Discussion, `4` Notifications, `5` Status/Help, or arrows + `Enter`; `Esc` again closes it). `F1`-`F5` do the same where the terminal passes them through. The **VS Code terminal does not** (it uses F1/F3/F5 itself), so use `Esc` there or run the TUI in a separate terminal. `Ctrl-C` quits.
 Browser: `Enter` in the search box searches, `Tab` switches box/list, `Enter` or `a` adds to library, `r` releases a new chapter.
 Library: `Enter` opens Update Chapter, `r` releases. Notifications: `s` subscribe/unsubscribe. Discussion: `Enter` on a room joins it.
 
