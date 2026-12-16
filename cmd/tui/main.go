@@ -419,7 +419,7 @@ func (t *tui) askAddToLibrary(i int) {
 		AddButtons([]string{"plan-to-read", "reading", "completed", "Cancel"}).
 		SetDoneFunc(func(_ int, label string) {
 			t.show(t.current)
-			if label == "Cancel" {
+			if label == "Cancel" || label == "" { // "" = Esc pressed
 				return
 			}
 			go func() {
